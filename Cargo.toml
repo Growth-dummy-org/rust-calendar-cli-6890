@@ -1,0 +1,6 @@
+[package]
+name = "rust-calendar-cli-6890"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
